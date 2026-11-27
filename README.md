@@ -7,3 +7,6 @@ Model: Q10=2 working assumption; matched history is normalized to 75F and blende
 
 ## v1.1 update
 Replace the root application files with this release, including the new styles.css. Existing local data uses the same storage key. Back up before updating. Previous/next browse independently of the active timer; Complete & advance changes the active step. Reopening resets later step timestamps after confirmation, retaining observations. The service worker cache is versioned separately from stored data. Close and reopen installed app tabs if an older cached version remains.
+
+## v1.2
+Independent persistent countdowns on each schedule step, including a fold interval timer. Start, pause, resume, stop, reset, edit duration or extend. Countdown controls do not change actual process timestamps. Start upcoming step countdowns by browsing to them; the timer shelf is available on every tab. Fold logging restarts the interval until the final fold. Timers show overdue time but do not deliver background alarms. Original estimates and countdown adjustments are retained in JSON backups. Existing active bake countdowns migrate from their current step start. Back up before upgrading.
