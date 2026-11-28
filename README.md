@@ -10,3 +10,6 @@ Replace the root application files with this release, including the new styles.c
 
 ## v1.2
 Independent persistent countdowns on each schedule step, including a fold interval timer. Start, pause, resume, stop, reset, edit duration or extend. Countdown controls do not change actual process timestamps. Start upcoming step countdowns by browsing to them; the timer shelf is available on every tab. Fold logging restarts the interval until the final fold. Timers show overdue time but do not deliver background alarms. Original estimates and countdown adjustments are retained in JSON backups. Existing active bake countdowns migrate from their current step start. Back up before upgrading.
+
+## v1.3
+New plans open in preview. Begin bake activates the session without starting a clock. Start step explicitly records process start; countdowns remain independent. Completing a step leaves the next step pending. Manage bake allows reset or discard; step timing details allow resetting the current step. Existing sessions retain their recorded progress and can be reset to preview. No background alarms.
