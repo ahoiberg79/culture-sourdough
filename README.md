@@ -13,3 +13,6 @@ Independent persistent countdowns on each schedule step, including a fold interv
 
 ## v1.3
 New plans open in preview. Begin bake activates the session without starting a clock. Start step explicitly records process start; countdowns remain independent. Completing a step leaves the next step pending. Manage bake allows reset or discard; step timing details allow resetting the current step. Existing sessions retain their recorded progress and can be reset to preview. No background alarms.
+
+## v1.4 fermentation planner
+Choose warm, shaped cold, or combined proof in Builder. Optional cold bulk follows warm bulk; adjust warm bulk target yourself. Set refrigerator and levain temperatures separately. The bake planner accepts a first-step start or desired oven loading time, with optional preheat overlap. Planned dates are estimates, not actual timestamps; use independent timers for overlapping steps. Existing recipes retain their prior cold/warm behavior and active sessions retain their original step lists. Reset/discard and create a new plan to apply new recipe settings. Cold duration is manual, not a validated fermentation model. Historical warm bulk matching separates cold-bulk recipes from other recipes.
